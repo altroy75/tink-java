@@ -1,0 +1,15 @@
+licenses(["notice"])
+
+java_test(
+    name = "JksKmsClientTest",
+    size = "small",
+    srcs = ["JksKmsClientTest.java"],
+    deps = [
+        "//src/main/java/com/google/crypto/tink:aead",
+        "//src/main/java/com/google/crypto/tink:kms_client",
+        "//src/main/java/com/google/crypto/tink:kms_clients",
+        "//src/main/java/com/google/crypto/tink/integration/jks",
+        "@maven//:com_google_truth_truth",
+        "@maven//:junit_junit",
+    ],
+)
