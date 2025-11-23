@@ -1,0 +1,15 @@
+licenses(["notice"])
+
+package(default_visibility = ["//visibility:public"])
+
+java_test(
+    name = "Pkcs11KmsClientTest",
+    size = "small",
+    srcs = ["Pkcs11KmsClientTest.java"],
+    deps = [
+        "//src/main/java/com/google/crypto/tink:aead",
+        "//src/main/java/com/google/crypto/tink/integration/hsm",
+        "@maven//:junit_junit",
+        "@maven//:org_mockito_mockito_core",
+    ],
+)
