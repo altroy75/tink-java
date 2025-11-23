@@ -1,0 +1,15 @@
+licenses(["notice"])
+
+package(default_visibility = ["//visibility:public"])
+
+java_library(
+    name = "hsm",
+    srcs = [
+        "Pkcs11Aead.java",
+        "Pkcs11KmsClient.java",
+    ],
+    deps = [
+        "//src/main/java/com/google/crypto/tink:aead",
+        "//src/main/java/com/google/crypto/tink:kms_client",
+    ],
+)
